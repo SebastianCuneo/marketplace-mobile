@@ -35,6 +35,16 @@ export const SERVICE_STATE_COLORS: Record<ServiceState, string> = {
 };
 
 /**
+ * Colores para cada estado (Hex colors para React Native)
+ */
+export const SERVICE_STATE_COLORS_HEX: Record<ServiceState, string> = {
+  [SERVICE_STATES.PUBLICADO]: '#2196F3',
+  [SERVICE_STATES.EN_EVALUACION]: '#FF9800',
+  [SERVICE_STATES.ASIGNADO]: '#9C27B0',
+  [SERVICE_STATES.COMPLETADO]: '#4CAF50',
+};
+
+/**
  * Transiciones de estado permitidas
  */
 export const ALLOWED_TRANSITIONS: Record<ServiceState, ServiceState[]> = {

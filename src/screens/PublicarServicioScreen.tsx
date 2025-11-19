@@ -206,6 +206,8 @@ export default function PublicarServicioScreen({ navigation }: any) {
                     mode="outlined"
                     onClose={() => eliminarInsumo(index)}
                     style={styles.chip}
+                    compact
+                    textStyle={styles.chipText}
                   >
                     {insumo.nombre} - {insumo.cantidad} {insumo.unidad}
                   </Chip>
@@ -291,6 +293,12 @@ const styles = StyleSheet.create({
   },
   chip: {
     marginBottom: 8,
+    marginRight: 8,
+    height: 32,
+  },
+  chipText: {
+    fontSize: 12,
+    marginVertical: 0,
   },
   actions: {
     flexDirection: 'row',
